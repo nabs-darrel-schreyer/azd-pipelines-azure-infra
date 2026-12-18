@@ -8,11 +8,11 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.1">
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.12">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Nabs.Launchpad.Core.SeedData" Version="10.0.203" />
+		<PackageReference Include="Nabs.Launchpad.Core.SeedData" Version="10.0.209" />
 	</ItemGroup>
 
 	<ItemGroup>
